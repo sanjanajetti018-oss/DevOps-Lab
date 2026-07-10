@@ -1,0 +1,16 @@
+<form action="/submit_registration" method="POST">
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" minlength="8" required>
+
+    <label for="terms">
+        <input type="checkbox" id="terms" name="terms" required> I agree to terms
+    </label>
+
+    <button type="submit">Register</button>
+</form>
